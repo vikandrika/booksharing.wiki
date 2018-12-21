@@ -1,4 +1,4 @@
-Добро пожаловать на Booksharing Wiki
+
 # Добро пожаловать на Booksharing Wiki!
 ***
 
